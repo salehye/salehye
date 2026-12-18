@@ -9,10 +9,13 @@
     Building scalable web architectures, high-performance APIs, and clean open-source packages from <strong>Yemen</strong>.
   </p>
 
-  <!-- Primary Action, Socials & Yemen Ranking Badges -->
+  <!-- Primary Action, Socials, npm & Yemen Ranking Badges -->
   <p align="center">
     <a href="https://saleh-ten.vercel.app/">
       <img src="https://img.shields.io/badge/Portfolio-saleh--ten.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+    </a>
+    <a href="https://www.npmjs.com/~salehye">
+      <img src="https://img.shields.io/badge/npm-~salehye-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Profile" />
     </a>
     <a href="https://linkedin.com/in/salehye">
       <img src="https://img.shields.io/badge/LinkedIn-salehye-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -41,8 +44,8 @@ I am **Saleh Al-Sanabani**, a **Software Engineer & Full Stack Web Developer** p
 
 - 🏗️ **Scalable Web Applications:** Designing modular full-stack platforms powered by **Laravel**, **Vue.js**, **React**, and **Next.js**.
 - ⚡ **Backend Optimization & Security:** Architecting fast RESTful APIs, hardened application layers, and well-indexed relational databases (**PostgreSQL** & **MySQL**).
-- 🌍 **Open-Source Collaboration:** Actively building and maintaining reusable developer packages and customizable starter templates for the community.
-- 🔗 **Explore My Work:** Check out live case studies and demos on my portfolio at **[saleh-ten.vercel.app](https://saleh-ten.vercel.app/)**.
+- 🌍 **Open-Source Collaboration:** Actively building and maintaining reusable PHP/Laravel packages, Vue.js editors, and customizable starter templates for the community.
+- 🔗 **Explore My Work:** Check out live case studies and demos on my portfolio at **[saleh-ten.vercel.app](https://saleh-ten.vercel.app/)**, and browse published packages on **[npm](https://www.npmjs.com/~salehye)**.
 
 ---
 
@@ -98,10 +101,26 @@ I am **Saleh Al-Sanabani**, a **Software Engineer & Full Stack Web Developer** p
       <th align="left">Project</th>
       <th align="left">Description</th>
       <th align="center">Core Stack</th>
-      <th align="center">Repository</th>
+      <th align="center">Links</th>
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong>✍️ @salehye/tiptap-editor-vue</strong></td>
+      <td>Multi-language rich-text editor package for Vue 3 & TypeScript built on Tiptap with responsive media support.</td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+        <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+      </td>
+      <td align="center">
+        <a href="https://www.npmjs.com/package/@salehye/tiptap-editor-vue">
+          <img src="https://img.shields.io/badge/npm_Package-CB3837?style=flat-square&logo=npm&logoColor=white" alt="tiptap-editor-vue npm" />
+        </a>
+        <a href="https://github.com/salehye/tiptap-editor-vue">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="tiptap-editor-vue repo" />
+        </a>
+      </td>
+    </tr>
     <tr>
       <td><strong>⚙️ laravel-settings</strong></td>
       <td>Lightweight PHP/Laravel package for cleanly storing, caching, and managing dynamic application settings.</td>
